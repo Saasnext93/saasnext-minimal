@@ -1,0 +1,5 @@
+{
+  "name": "Verbum - A Kinetic Storyteller Portfolio",
+  "description": "An immersive, text-only portfolio experience for authors and storytellers, utilizing GSAP for seamless horizontal scrolling and kinetic typography transitions.",
+  "requestFramePermissions": []
+}
